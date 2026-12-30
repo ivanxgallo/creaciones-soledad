@@ -20,7 +20,8 @@
     return;
   }
   const prendas = datos.prendas;
-  $("nombre").textContent = cfg.nombre;
+  $("logo").alt = cfg.nombre;
+  if (cfg.banner) { $("banner").src = cfg.banner; $("banner").hidden = false; }
   $("bajada").textContent = cfg.bajada;
   $("lugar").textContent = [cfg.direccion, cfg.horario].filter(Boolean).join(". ");
   $("aviso").hidden = !datos.ejemplo;

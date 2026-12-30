@@ -5,16 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Creaciones Soledad: ropa de talla especial en Patronato</title>
 <meta name="description" content="Catálogo con precios. Elige tu talla y haz tu pedido por WhatsApp.">
-<meta name="theme-color" content="#ffcd38">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="fotos/icono.png">
+<link rel="apple-touch-icon" href="fotos/icono.png">
+<meta property="og:title" content="Creaciones Soledad, tallas especiales">
+<meta property="og:description" content="Elige tu talla y haz tu pedido por WhatsApp.">
+<meta property="og:image" content="https://ivanxgallo.github.io/creaciones-soledad/fotos/compartir.jpg">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <p id="aviso" hidden>Página de prueba: las prendas y los precios son ejemplos.</p>
 <header>
-  <h1 id="nombre">Creaciones Soledad</h1>
+  <h1><img id="logo" src="fotos/logo.webp" width="1501" height="652" alt="Creaciones Soledad"></h1>
   <p id="bajada"></p>
+  <img id="banner" alt="" hidden>
 </header>
-<section class="huincha" aria-labelledby="pregunta">
+<svg class="onda" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 84C180 8 420 14 640 52S1040 98 1200 22V121H0Z"/>
+  <path class="brillo" d="M300 58C520 44 700 104 900 94S1130 72 1200 50"/>
+</svg>
+<section class="buscar" aria-labelledby="pregunta">
   <h2 id="pregunta">¿Qué talla buscas?</h2>
   <div id="tallas" role="group" aria-labelledby="pregunta"></div>
 </section>

@@ -135,7 +135,8 @@ def main():
 
     usadas = {f for p in catalogo["prendas"] for f in p["fotos"]}
     for f in FOTOS.glob("*.jpg"):
-        if f"fotos/{f.name}" not in usadas:
+        # Solo las fotos que bajó este script (nombre de 16 caracteres); no toca el logo ni el banner.
+        if re.fullmatch(r"[0-9a-f]{16}", f.stem) and f"fotos/{f.name}" not in usadas:
             f.unlink()
 
     print(f"{len(catalogo['prendas'])} prendas, {len(problemas)} con problemas")

@@ -31,6 +31,14 @@ Están en `config.json`. El número va con código de país, por ejemplo `"56912
 
 En **Settings > Pages**, elige **GitHub Actions** en *Source*. Después, en **Actions > Publicar página**, toca **Run workflow**.
 
+## Banner
+
+Es opcional. Sube una foto horizontal a `fotos/`, por ejemplo `banner.jpg`, y en `config.json` pon `"banner": "fotos/banner.jpg"`. Aparece bajo el logo.
+
+## Dominio propio
+
+Al cambiar de dirección, actualiza la de `og:image` en `index.html`. Es la imagen que se ve al compartir el link por WhatsApp.
+
 ## Fotos
 
 De frente, prenda completa, fondo liso y en vertical. Se achican y se les borra la ubicación antes de publicarlas en la página. El archivo original queda adjunto al formulario, que es público.
@@ -39,4 +47,4 @@ De frente, prenda completa, fondo liso y en vertical. Se achican y se les borra 
 
 `python3 -m http.server` y abre http://localhost:8000
 
-La fuente Archivo se usa bajo la licencia incluida en `fuentes/LICENSE`.
+Las fuentes Crimson Pro y Figtree se usan bajo las licencias incluidas en `fuentes/`.

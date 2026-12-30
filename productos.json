@@ -13,7 +13,7 @@
         "54"
       ],
       "colores": [
-        "Azul",
+        "Rojo",
         "Negro"
       ],
       "medidas": {
@@ -43,7 +43,7 @@
       ],
       "colores": [
         "Blanco",
-        "Rosado"
+        "Negro"
       ],
       "medidas": {
         "46": "busto 108, cintura 100",
@@ -72,7 +72,7 @@
       ],
       "colores": [
         "Negro",
-        "Verde oscuro"
+        "Gris"
       ],
       "medidas": {
         "48": "cintura 98, cadera 120",
@@ -99,8 +99,8 @@
         "58"
       ],
       "colores": [
-        "Rojo",
-        "Beige"
+        "Gris oscuro",
+        "Negro"
       ],
       "medidas": {
         "50": "busto 118",
@@ -126,7 +126,7 @@
         "50"
       ],
       "colores": [
-        "Morado"
+        "Burdeo"
       ],
       "medidas": {
         "46": "cintura 94, cadera 116",
@@ -152,7 +152,7 @@
         "60"
       ],
       "colores": [
-        "Verde petróleo"
+        "Negro"
       ],
       "medidas": {
         "52": "busto 124, cadera 130",
