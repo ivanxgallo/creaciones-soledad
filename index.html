@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creaciones Soledad: ropa de talla especial en Patronato</title>
+<meta name="description" content="Catálogo con precios. Elige tu talla y haz tu pedido por WhatsApp.">
+<meta name="theme-color" content="#ffcd38">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p id="aviso" hidden>Página de prueba: las prendas y los precios son ejemplos.</p>
+<header>
+  <h1 id="nombre">Creaciones Soledad</h1>
+  <p id="bajada"></p>
+</header>
+<section class="huincha" aria-labelledby="pregunta">
+  <h2 id="pregunta">¿Qué talla buscas?</h2>
+  <div id="tallas" role="group" aria-labelledby="pregunta"></div>
+</section>
+<main>
+  <div id="tipos" role="group" aria-label="Tipo de prenda"></div>
+  <p id="cuenta" aria-live="polite"></p>
+  <ul id="catalogo"></ul>
+</main>
+<footer>
+  <p id="lugar"></p>
+  <p>Los precios y la disponibilidad se confirman por WhatsApp.</p>
+</footer>
+<button id="barra" type="button" hidden></button>
+<dialog id="ficha" aria-labelledby="f-nombre"></dialog>
+<dialog id="pedido" aria-labelledby="p-titulo"></dialog>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+{
+  "ejemplo": true,
+  "prendas": [
+    {
+      "id": 900,
+      "nombre": "Vestido a lunares",
+      "precio": 29990,
+      "tipo": "Vestidos",
+      "tallas": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "colores": [
+        "Azul",
+        "Negro"
+      ],
+      "medidas": {
+        "48": "busto 112, cintura 100, cadera 120",
+        "50": "busto 116, cintura 104, cadera 124",
+        "52": "busto 120, cintura 108, cadera 128",
+        "54": "busto 124, cintura 112, cadera 132"
+      },
+      "descripcion": "Tela que cae suelta, con cintura marcada. Largo bajo la rodilla.",
+      "agotada": false,
+      "fotos": [
+        "fotos/ejemplo-vestido.svg"
+      ]
+    },
+    {
+      "id": 901,
+      "nombre": "Blusa con botones",
+      "precio": 17990,
+      "tipo": "Blusas",
+      "tallas": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "colores": [
+        "Blanco",
+        "Rosado"
+      ],
+      "medidas": {
+        "46": "busto 108, cintura 100",
+        "48": "busto 112, cintura 104",
+        "50": "busto 116, cintura 108",
+        "52": "busto 120, cintura 112",
+        "54": "busto 124, cintura 116",
+        "56": "busto 128, cintura 120"
+      },
+      "descripcion": "Algodón fresco. Se lava a máquina.",
+      "agotada": false,
+      "fotos": [
+        "fotos/ejemplo-blusa.svg"
+      ]
+    },
+    {
+      "id": 902,
+      "nombre": "Pantalón de vestir",
+      "precio": 22990,
+      "tipo": "Pantalones",
+      "tallas": [
+        "48",
+        "50",
+        "52",
+        "56"
+      ],
+      "colores": [
+        "Negro",
+        "Verde oscuro"
+      ],
+      "medidas": {
+        "48": "cintura 98, cadera 120",
+        "50": "cintura 102, cadera 124",
+        "52": "cintura 106, cadera 128",
+        "56": "cintura 110, cadera 132"
+      },
+      "descripcion": "Pretina con elástico atrás. No se transparenta.",
+      "agotada": false,
+      "fotos": [
+        "fotos/ejemplo-pantalon.svg"
+      ]
+    },
+    {
+      "id": 903,
+      "nombre": "Chaleco tejido",
+      "precio": 24990,
+      "tipo": "Chalecos",
+      "tallas": [
+        "50",
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "colores": [
+        "Rojo",
+        "Beige"
+      ],
+      "medidas": {
+        "50": "busto 118",
+        "52": "busto 122",
+        "54": "busto 126",
+        "56": "busto 130",
+        "58": "busto 134"
+      },
+      "descripcion": "Tejido grueso, no pica.",
+      "agotada": false,
+      "fotos": [
+        "fotos/ejemplo-chaleco.svg"
+      ]
+    },
+    {
+      "id": 904,
+      "nombre": "Falda con pliegues",
+      "precio": 19990,
+      "tipo": "Faldas",
+      "tallas": [
+        "46",
+        "48",
+        "50"
+      ],
+      "colores": [
+        "Morado"
+      ],
+      "medidas": {
+        "46": "cintura 94, cadera 116",
+        "48": "cintura 98, cadera 120",
+        "50": "cintura 102, cadera 124"
+      },
+      "descripcion": "Forrada, con cierre al costado.",
+      "agotada": true,
+      "fotos": [
+        "fotos/ejemplo-falda.svg"
+      ]
+    },
+    {
+      "id": 905,
+      "nombre": "Abrigo de paño",
+      "precio": 49990,
+      "tipo": "Abrigos",
+      "tallas": [
+        "52",
+        "54",
+        "56",
+        "58",
+        "60"
+      ],
+      "colores": [
+        "Verde petróleo"
+      ],
+      "medidas": {
+        "52": "busto 124, cadera 130",
+        "54": "busto 128, cadera 134",
+        "56": "busto 132, cadera 138",
+        "58": "busto 136, cadera 142",
+        "60": "busto 140, cadera 146"
+      },
+      "descripcion": "Forrado, con dos bolsillos.",
+      "agotada": false,
+      "fotos": [
+        "fotos/ejemplo-abrigo.svg"
+      ]
+    }
+  ]
+}
