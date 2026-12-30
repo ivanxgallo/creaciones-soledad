@@ -1,0 +1,77 @@
+name: Agregar una prenda
+description: Llena esto y la prenda aparece en la página en un par de minutos.
+title: "Prenda nueva"
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre
+      placeholder: Vestido Rosa
+    validations:
+      required: true
+  - type: input
+    id: precio
+    attributes:
+      label: Precio
+      description: En pesos.
+      placeholder: "24.990"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Vestidos
+        - Blusas
+        - Pantalones
+        - Faldas
+        - Chalecos
+        - Abrigos
+        - Otros
+    validations:
+      required: true
+  - type: input
+    id: tallas
+    attributes:
+      label: Tallas
+      description: Separadas por coma.
+      placeholder: 48, 50, 52, 54
+    validations:
+      required: true
+  - type: textarea
+    id: fotos
+    attributes:
+      label: Fotos
+      description: Toca el cuadro y adjunta una o más fotos. La primera es la que se ve en el catálogo.
+    validations:
+      required: true
+  - type: input
+    id: colores
+    attributes:
+      label: Colores
+      description: Opcional. Separados por coma.
+      placeholder: Azul, negro
+  - type: textarea
+    id: medidas
+    attributes:
+      label: Medidas
+      description: Opcional. Una línea por talla, en centímetros.
+      placeholder: |
+        50: busto 116, cintura 104, cadera 124
+        52: busto 120, cintura 108, cadera 128
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción
+      description: Opcional. Tela, largo, si estira, cómo se lava.
+  - type: dropdown
+    id: estado
+    attributes:
+      label: Estado
+      options:
+        - Disponible
+        - Agotada
+      default: 0
+    validations:
+      required: true
